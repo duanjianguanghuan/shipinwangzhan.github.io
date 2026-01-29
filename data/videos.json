@@ -1,0 +1,22 @@
+{
+  "videos": [
+    {
+      "id": "1",
+      "name": "示例视频 1",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "description": "这是一个示例视频，用于测试视频播放功能。",
+      "thumbnail": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=video%20thumbnail%20example%201&image_size=square"
+    },
+    {
+      "id": "2",
+      "name": "示例视频 2",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "description": "这是第二个示例视频，展示视频列表功能。",
+      "thumbnail": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=video%20thumbnail%20example%202&image_size=square"
+    }
+  ],
+  "admin": {
+    "username": "admin",
+    "password": "admin123"
+  }
+}
