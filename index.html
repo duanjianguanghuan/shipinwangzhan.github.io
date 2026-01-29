@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频播放网站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>视频播放网站</h1>
+            <nav>
+                <a href="index.html">首页</a>
+                <a href="admin-login.html" id="admin-link" style="display: none;">管理后台</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section id="video-list" class="video-section">
+            <h2 class="section-title">视频列表</h2>
+            <div class="video-grid" id="video-container"></div>
+        </section>
+        
+        <section id="video-player" class="player-section" style="display: none;">
+            <div class="player-container">
+                <div class="player-header">
+                    <button id="back-btn" class="back-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                        </svg>
+                        返回列表
+                    </button>
+                    <h3 id="current-video-title" class="player-title"></h3>
+                </div>
+                <div class="video-player-wrapper">
+                    <video id="main-video" controls width="100%" height="auto"></video>
+                </div>
+                <div class="player-info">
+                    <p id="video-description" class="player-description"></p>
+                    <div class="player-meta">
+                        <span id="video-stats">播放统计</span>
+                        <span id="video-date">上传时间</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 视频播放网站 - 版权所有</p>
+        </div>
+    </footer>
+    
+    <script src="api/api.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
